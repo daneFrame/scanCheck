@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    // Write your code here
+    int input;
+    int result = scanf("%d", &input);
+
+    if (result == 1){
+            if (input >= 10 && input <= 50){
+                printf("Valid input!");
+                return 0;
+            }
+        printf("Out of range!");
+        return 0;
+    }
+    printf("Invalid input type!");
+
+    return 0;
+}
